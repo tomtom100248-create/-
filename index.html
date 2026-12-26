@@ -11,7 +11,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
       background: #f4f6f9;
       color: #1f2937;
-      line-height: 1.6;
+      line-height: 1.65;
       padding: 16px;
     }
     .container {
@@ -130,16 +130,6 @@
       font-size: 0.85rem;
       color: #374151;
     }
-    .ad-space {
-      border: 1px dashed #cbd5e1;
-      border-radius: 10px;
-      padding: 18px 12px;
-      text-align: center;
-      font-size: 0.78rem;
-      color: #94a3b8;
-      background: #f8fafc;
-      margin-bottom: 16px;
-    }
     .info h2 {
       font-size: 1rem;
       margin-bottom: 8px;
@@ -153,11 +143,45 @@
     .info ul {
       padding-left: 18px;
     }
+    details {
+      border-top: 1px solid #e5e7eb;
+      padding: 12px 0;
+    }
+    details:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+    summary {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #111827;
+      cursor: pointer;
+      list-style: none;
+    }
+    .policy-body {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: #4b5563;
+    }
+    .policy-body p {
+      margin-bottom: 8px;
+    }
+    .btn-link {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 8px 14px;
+      background: #111827;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
     footer {
       text-align: center;
       font-size: 0.75rem;
       color: #9ca3af;
-      padding: 10px 0 20px;
+      padding: 10px 0 24px;
     }
   </style>
 </head>
@@ -216,19 +240,53 @@
       <div class="advice" id="adviceText">数値を入力するとペースの目安が表示されます。</div>
     </div>
 
-    <!-- 広告枠（アドセンス取得後にコードをここに貼る） -->
-    <div class="ad-space">
-      スポンサーリンク（広告表示スペース）
+    <!-- 広告枠（PR表記を必ず入れる） -->
+    <div class="card info">
+      <p style="font-size:0.72rem; color:#6b7280; margin-bottom:4px;">PR / 広告</p>
+      <p style="font-weight:700; margin-bottom:6px;">スキマ時間の勉強を効率化するなら</p>
+      <p>スマホ1つで動画講義や問題演習ができる学習サービスも活用してみてください。</p>
+      <a class="btn-link" href="ここにASPのアフィリエイトリンクを貼る" target="_blank" rel="noopener noreferrer">無料体験を見てみる</a>
     </div>
 
-    <!-- 解説・SEO用テキスト -->
+    <!-- 使い方・FAQ -->
     <div class="card info">
-      <h2>このツールの使い方</h2>
+      <h2>使い方とよくある質問</h2>
       <ul>
         <li><strong>目標日</strong>に試験日や資格の受験日を入力します。</li>
-        <li><strong>目標の総時間</strong>と<strong>現在の達成時間</strong>を入れると、1日に必要な勉強時間が自動で計算されます。</li>
-        <li>入力した内容はスマホのブラウザに自動保存されるので、次回開いたときも続きから確認できます。</li>
+        <li><strong>目標の総時間</strong>と<strong>現在の達成時間</strong>を入れると、1日に必要な時間が自動で出ます。</li>
+        <li><strong>Q. 入力したデータは送信される？</strong> 送信されません。お使いのブラウザ（localStorage）内にのみ保存されます。</li>
+        <li><strong>Q. 休日の分を軽くしたいときは？</strong> 余裕を持った総時間を設定するか、達成時間を少し控えめに入力して調整してみてください。</li>
       </ul>
+    </div>
+
+    <!-- プライバシーポリシー・お問い合わせ・運営者情報 -->
+    <div class="card">
+      <details>
+        <summary>プライバシーポリシー</summary>
+        <div class="policy-body">
+          <p><strong>入力データの取り扱い：</strong>本ツールに入力された目標日や勉強時間は、お使いの端末のブラウザ（localStorage）に保存され、運営者のサーバーへ送信されることはありません。</p>
+          <p><strong>広告配信について：</strong>当サイトでは、第三者配信の広告サービス（Google AdSense等）およびアフィリエイトプログラムを利用する場合があります。広告配信事業者は、ユーザーの興味に応じた広告を表示するためにCookieを使用することがあります。</p>
+          <p><strong>Cookieの管理：</strong>ブラウザの設定からCookieを無効化したり、保存されたデータを削除したりすることが可能です。</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>お問い合わせ・運営者情報</summary>
+        <div class="policy-body">
+          <p>運営者：tomtom（個人運営）</p>
+          <p>不具合の報告やご要望は、以下のフォームまたは連絡先からお知らせください。</p>
+          <!-- GoogleフォームのURLなどに書き換えてください -->
+          <a class="btn-link" href="https://forms.gle/example" target="_blank" rel="noopener noreferrer">お問い合わせフォームを開く</a>
+        </div>
+      </details>
+
+      <details>
+        <summary>免責事項・アフィリエイト表記</summary>
+        <div class="policy-body">
+          <p>本ツールの計算結果は目安であり、試験の合否や成果を保証するものではありません。</p>
+          <p>当サイトの一部リンクにはアフィリエイト（PR）が含まれる場合があります。</p>
+        </div>
+      </details>
     </div>
 
     <footer>
@@ -248,7 +306,6 @@
     const progressFillEl = document.getElementById('progressFill');
     const adviceTextEl = document.getElementById('adviceText');
 
-    // 保存データの読み込み（なければ30日後を初期値に）
     const saved = JSON.parse(localStorage.getItem('studyCalcData') || '{}');
     if (saved.targetDate) {
       targetDateEl.value = saved.targetDate;
@@ -265,7 +322,6 @@
       const done = Math.max(0, parseFloat(doneHoursEl.value) || 0);
       const targetStr = targetDateEl.value;
 
-      // 自動保存
       localStorage.setItem('studyCalcData', JSON.stringify({
         targetDate: targetStr,
         totalHours: total,
@@ -325,3 +381,4 @@
   </script>
 </body>
 </html>
+    
